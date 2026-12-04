@@ -1,86 +1,86 @@
 [
  {
   "name": "hero-kuchnia",
-  "w": 2400,
-  "h": 1350,
-  "typ": "GEN → potem PRAWDZIWE",
+  "w": 1376,
+  "h": 768,
+  "typ": "GEN (Google Flow)",
   "opis": "Hero: praca w kuchni Chochelki"
  },
  {
   "name": "dzial-kuchnia",
-  "w": 1600,
-  "h": 1200,
-  "typ": "GEN",
+  "w": 1376,
+  "h": 768,
+  "typ": "GEN (Google Flow)",
   "opis": "Karta działu: Restauracja"
  },
  {
   "name": "dzial-porzadek",
-  "w": 1600,
-  "h": 1200,
-  "typ": "GEN",
+  "w": 1376,
+  "h": 768,
+  "typ": "GEN (Google Flow)",
   "opis": "Karta działu: porządek i zieleń"
  },
  {
   "name": "misja-praca",
-  "w": 1800,
-  "h": 1200,
-  "typ": "PRAWDZIWE (zgody!)",
+  "w": 1200,
+  "h": 896,
+  "typ": "GEN (Google Flow)",
   "opis": "Misja: pracownik i instruktor"
  },
  {
   "name": "catering",
-  "w": 1800,
-  "h": 1200,
-  "typ": "GEN",
+  "w": 1264,
+  "h": 848,
+  "typ": "GEN (Google Flow)",
   "opis": "Catering"
  },
  {
   "name": "dowoz",
-  "w": 1600,
-  "h": 1200,
-  "typ": "GEN",
+  "w": 1264,
+  "h": 848,
+  "typ": "GEN (Google Flow)",
   "opis": "Obiad na wynos / dowóz"
  },
  {
   "name": "restauracja-hero",
-  "w": 2400,
-  "h": 1350,
-  "typ": "PRAWDZIWE (sala) / GEN tymczasowo",
+  "w": 1376,
+  "h": 768,
+  "typ": "GEN (Google Flow)",
   "opis": "Hero restauracji"
  },
  {
   "name": "uslugi-hero",
-  "w": 2400,
-  "h": 1350,
-  "typ": "GEN",
+  "w": 1376,
+  "h": 768,
+  "typ": "GEN (Google Flow)",
   "opis": "Hero usług: czysta klatka schodowa"
  },
  {
   "name": "uslugi-wewnatrz",
-  "w": 1200,
-  "h": 1500,
-  "typ": "GEN",
+  "w": 1376,
+  "h": 768,
+  "typ": "GEN (Google Flow)",
   "opis": "Usługi w budynku"
  },
  {
   "name": "uslugi-zewnatrz",
-  "w": 1200,
-  "h": 1500,
-  "typ": "GEN",
+  "w": 1376,
+  "h": 768,
+  "typ": "GEN (Google Flow)",
   "opis": "Usługi na zewnątrz"
  },
  {
   "name": "uslugi-zespol",
-  "w": 1800,
-  "h": 1200,
-  "typ": "PRAWDZIWE (zgody!)",
+  "w": 1200,
+  "h": 896,
+  "typ": "GEN (Google Flow)",
   "opis": "Ekipa z instruktorem przy pracy"
  },
  {
   "name": "firmy-spotkanie",
-  "w": 1800,
-  "h": 1200,
-  "typ": "GEN",
+  "w": 1376,
+  "h": 768,
+  "typ": "GEN (Google Flow)",
   "opis": "Catering na spotkanie firmowe"
  },
  {
