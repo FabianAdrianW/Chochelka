@@ -1,94 +1,63 @@
-# ZAZ Oława: plan zdjęć i prompty do Google Flow
+# ZAZ Oława: prompty do Google Flow (v2, gotowe do wklejenia)
 
-## Zasada
-- **GEN** = generujemy w Google Flow. Tylko ujęcia bez rozpoznawalnych osób: dłonie, przedmioty, jedzenie, wnętrza ogólne, zieleń. Nie generujemy osób z niepełnosprawnościami ani „naszego zespołu”, bo strona mówi wtedy nieprawdę o ZAZ.
-- **PRAWDZIWE** = zdjęcia z ZAZ (sesja przy wizycie), za pisemną zgodą każdej osoby na fotografii. Do czasu sesji w tych miejscach są wygenerowane zastępstwa (także bez twarzy) albo zaślepka.
-- Pliki zapisz pod nazwą z kolumny „plik”. Wrzuć mi je, podmienię i skompresuję do WebP.
-
-| plik | gdzie na stronie | proporcje | źródło |
-|---|---|---|---|
-| hero-kuchnia | Start, hero | 16:9 | GEN teraz, potem PRAWDZIWE |
-| dzial-kuchnia | Start, karta Restauracja | 16:10 | GEN |
-| dzial-porzadek | Start, karta Sprzątanie i zieleń | 16:10 | GEN |
-| misja-praca | Start „Tak Twoje zamówienie pomaga”, O nas, Kadra | 4:3 | PRAWDZIWE (zastępczo GEN-dłonie) |
-| catering | Start i Restauracja, catering | 3:2 | GEN |
-| dowoz | Restauracja, „W kuchni pracuje nasz zespół” | 3:2 | GEN |
-| restauracja-hero | Restauracja, hero | 16:9 | PRAWDZIWE (sala), zastępczo GEN |
-| uslugi-hero | Sprzątanie i zieleń, hero | 16:9 | GEN |
-| uslugi-wewnatrz | Usługi, kolumna „W budynku” | 16:9 | GEN |
-| uslugi-zewnatrz | Usługi, kolumna „Na zewnątrz” | 16:9 | GEN |
-| uslugi-zespol | Usługi, „Kto u Ciebie sprząta” | 4:3 | PRAWDZIWE (zastępczo GEN-dłonie) |
-| firmy-spotkanie | Dla firm, hero | 16:9 | GEN |
-| o-nas-budynek | O nas, hero | 16:9 | PRAWDZIWE (budynek ul. 3 Maja 18j) |
-| kontakt-wejscie | Kontakt, dojazd | 3:2 | PRAWDZIWE (wejście) |
-
-## Prompty (gotowe do wklejenia, każdy osobno)
+Każdy prompt wklejasz w całości. Proporcje wybierasz w Flow. Zdjęcia budynku (o-nas-budynek) i wejścia (kontakt-wejscie) tylko prawdziwe.
 
 **hero-kuchnia (16:9)**
 ```
-Close-up of hands in a white chef jacket ladling steaming homemade vegetable soup with a red ladle into a white bowl, professional stainless steel kitchen of a small community restaurant in the background softly blurred, warm morning light through a window, space on the left side of the frame kept darker and calm for text. Documentary editorial photography, natural soft daylight from the side, warm neutral palette of off-white, light oak and stainless steel, a single deep red accent object (#C01824), realistic textures, candid and calm, Polish small-town setting, 35mm lens, shallow depth of field, photorealistic, no text, no logos, no watermarks, no recognizable faces
+Hands in a crisp white chef apron ladling creamy homemade vegetable soup with a red enamel ladle into an elegant white ceramic bowl, bright modern open kitchen with light oak shelves, white tiles and fresh herbs in pots behind, morning sun streaming in, steam glowing in the light, generous empty calm space on the left side of the frame for text. High-end editorial lifestyle photography as seen in a modern design and food magazine, bright airy natural light, clean contemporary Scandinavian-inspired interior, warm white and light oak tones with soft sage green, one subtle deep red accent detail, appetizing and inviting, premium yet homely, carefully styled composition, crisp focus with soft creamy background blur, shot on a full-frame camera with a 50mm lens, high dynamic range, true-to-life colors, photorealistic, no text, no logos, no watermarks, no recognizable faces, nothing dated, worn or gloomy
 ```
 
 **dzial-kuchnia (16:10)**
 ```
-A large stainless steel pot of golden chicken broth with a red ladle resting on the rim, fresh dill and carrots on a wooden board next to it, kitchen counter of a small restaurant, steam rising, soft side light. Documentary editorial photography, natural soft daylight from the side, warm neutral palette of off-white, light oak and stainless steel, a single deep red accent object (#C01824), realistic textures, candid and calm, Polish small-town setting, 35mm lens, shallow depth of field, photorealistic, no text, no logos, no watermarks, no recognizable faces
+Beautifully styled overhead view of a rustic ceramic bowl of golden clear chicken broth with fine noodles, carrot slices and fresh dill, a red ladle resting beside it on a light linen napkin, bowls of chopped herbs and fresh bread around, light oak table, soft window light. High-end editorial lifestyle photography as seen in a modern design and food magazine, bright airy natural light, clean contemporary Scandinavian-inspired interior, warm white and light oak tones with soft sage green, one subtle deep red accent detail, appetizing and inviting, premium yet homely, carefully styled composition, crisp focus with soft creamy background blur, shot on a full-frame camera with a 50mm lens, high dynamic range, true-to-life colors, photorealistic, no text, no logos, no watermarks, no recognizable faces, nothing dated, worn or gloomy
 ```
 
 **dzial-porzadek (16:10)**
 ```
-Work gloves and a wooden-handled rake leaning against a low fence beside a neat green lawn and a swept concrete sidewalk in front of a Polish apartment block, autumn leaves gathered in a small pile, one red bucket, soft overcast light. Documentary editorial photography, natural soft daylight from the side, warm neutral palette of off-white, light oak and stainless steel, a single deep red accent object (#C01824), realistic textures, candid and calm, Polish small-town setting, 35mm lens, shallow depth of field, photorealistic, no text, no logos, no watermarks, no recognizable faces
+A perfectly manicured green lawn and neat flower bed with lavender and ornamental grasses in front of a modern, freshly renovated light-colored residential building with large windows, a clean swept light stone path, a pair of quality work gloves and a wooden-handled rake leaning neatly against a low hedge, golden late-afternoon sunlight. High-end editorial lifestyle photography as seen in a modern design and food magazine, bright airy natural light, clean contemporary Scandinavian-inspired interior, warm white and light oak tones with soft sage green, one subtle deep red accent detail, appetizing and inviting, premium yet homely, carefully styled composition, crisp focus with soft creamy background blur, shot on a full-frame camera with a 50mm lens, high dynamic range, true-to-life colors, photorealistic, no text, no logos, no watermarks, no recognizable faces, nothing dated, worn or gloomy
 ```
 
-**misja-praca (4:3) – zastępczo, docelowo prawdziwe zdjęcie**
+**misja-praca (4:3)**
 ```
-Two pairs of hands working together at a kitchen counter, one person guiding the other while slicing vegetables on a wooden cutting board, aprons visible from the chest down, community kitchen, warm natural light, focus on cooperation and care. Documentary editorial photography, natural soft daylight from the side, warm neutral palette of off-white, light oak and stainless steel, a single deep red accent object (#C01824), realistic textures, candid and calm, Polish small-town setting, 35mm lens, shallow depth of field, photorealistic, no text, no logos, no watermarks, no recognizable faces
+Two people in clean white aprons working side by side at a light oak kitchen counter, seen from the chest down, one gently guiding the other's hands while slicing colorful fresh vegetables on a wooden board, bright modern kitchen, warm sunlight, a feeling of patience, care and teamwork. High-end editorial lifestyle photography as seen in a modern design and food magazine, bright airy natural light, clean contemporary Scandinavian-inspired interior, warm white and light oak tones with soft sage green, one subtle deep red accent detail, appetizing and inviting, premium yet homely, carefully styled composition, crisp focus with soft creamy background blur, shot on a full-frame camera with a 50mm lens, high dynamic range, true-to-life colors, photorealistic, no text, no logos, no watermarks, no recognizable faces, nothing dated, worn or gloomy
 ```
 
 **catering (3:2)**
 ```
-A long table set for a family celebration with homemade Polish dishes on white platters: pierogi, roasted chicken, salads, a cake, linen tablecloth, one red serving bowl, guests out of frame, bright daylight from windows. Documentary editorial photography, natural soft daylight from the side, warm neutral palette of off-white, light oak and stainless steel, a single deep red accent object (#C01824), realistic textures, candid and calm, Polish small-town setting, 35mm lens, shallow depth of field, photorealistic, no text, no logos, no watermarks, no recognizable faces
+An elegant buffet table for a family celebration in a bright room with large windows: homemade dishes beautifully plated on white porcelain and wooden boards, golden roasted chicken, colorful salads, pierogi garnished with herbs, a layered fruit cake, white linen tablecloth, eucalyptus sprigs and small flowers as decoration, glasses catching the light, guests out of frame. High-end editorial lifestyle photography as seen in a modern design and food magazine, bright airy natural light, clean contemporary Scandinavian-inspired interior, warm white and light oak tones with soft sage green, one subtle deep red accent detail, appetizing and inviting, premium yet homely, carefully styled composition, crisp focus with soft creamy background blur, shot on a full-frame camera with a 50mm lens, high dynamic range, true-to-life colors, photorealistic, no text, no logos, no watermarks, no recognizable faces, nothing dated, worn or gloomy
 ```
 
 **dowoz (3:2)**
 ```
-Packed lunch boxes with homemade soup and a main course on a counter, a hand placing them into a paper takeaway bag, handwritten order note beside, red ladle in the background, small restaurant kitchen. Documentary editorial photography, natural soft daylight from the side, warm neutral palette of off-white, light oak and stainless steel, a single deep red accent object (#C01824), realistic textures, candid and calm, Polish small-town setting, 35mm lens, shallow depth of field, photorealistic, no text, no logos, no watermarks, no recognizable faces
+Neatly packed eco-friendly takeaway boxes with a colorful homemade lunch, soup in a kraft paper cup with lid, placed in a branded-free kraft paper bag on a clean white counter, a hand tying the bag with twine, fresh herbs and a small red detail, bright modern kitchen background softly blurred. High-end editorial lifestyle photography as seen in a modern design and food magazine, bright airy natural light, clean contemporary Scandinavian-inspired interior, warm white and light oak tones with soft sage green, one subtle deep red accent detail, appetizing and inviting, premium yet homely, carefully styled composition, crisp focus with soft creamy background blur, shot on a full-frame camera with a 50mm lens, high dynamic range, true-to-life colors, photorealistic, no text, no logos, no watermarks, no recognizable faces, nothing dated, worn or gloomy
 ```
 
-**restauracja-hero (16:9) – zastępczo, docelowo zdjęcie sali Chochelki**
+**restauracja-hero (16:9)**
 ```
-Interior of a small cozy community restaurant in a Polish town at lunchtime, simple wooden tables and chairs, white bowls of soup on a table near a window, plants on the windowsill, a red ladle on the serving counter in the background, empty of people, warm and clean. Documentary editorial photography, natural soft daylight from the side, warm neutral palette of off-white, light oak and stainless steel, a single deep red accent object (#C01824), realistic textures, candid and calm, Polish small-town setting, 35mm lens, shallow depth of field, photorealistic, no text, no logos, no watermarks, no recognizable faces
+Interior of a cozy modern neighborhood bistro at lunchtime, light oak tables, white walls, green plants, linen napkins, bowls of steaming soup and plates of homemade food on a table by a large sunny window, pendant lamps, warm inviting atmosphere, no people. High-end editorial lifestyle photography as seen in a modern design and food magazine, bright airy natural light, clean contemporary Scandinavian-inspired interior, warm white and light oak tones with soft sage green, one subtle deep red accent detail, appetizing and inviting, premium yet homely, carefully styled composition, crisp focus with soft creamy background blur, shot on a full-frame camera with a 50mm lens, high dynamic range, true-to-life colors, photorealistic, no text, no logos, no watermarks, no recognizable faces, nothing dated, worn or gloomy
 ```
 
 **uslugi-hero (16:9)**
 ```
-Freshly cleaned bright staircase in a Polish apartment building, shiny tiled floor, clean handrail, sunlight from the window on the landing, a red mop bucket standing neatly at the side, calm and orderly, dark left side of the frame for text. Documentary editorial photography, natural soft daylight from the side, warm neutral palette of off-white, light oak and stainless steel, a single deep red accent object (#C01824), realistic textures, candid and calm, Polish small-town setting, 35mm lens, shallow depth of field, photorealistic, no text, no logos, no watermarks, no recognizable faces
+Spotless bright stairwell in a modern renovated residential building, light grey stone stairs gleaming, sleek black handrail, white walls, large window flooding the landing with soft sunlight, a green plant in the corner, a tidy red cleaning bucket standing neatly at the side, calm and fresh, softer darker area on the left of the frame for text. High-end editorial lifestyle photography as seen in a modern design and food magazine, bright airy natural light, clean contemporary Scandinavian-inspired interior, warm white and light oak tones with soft sage green, one subtle deep red accent detail, appetizing and inviting, premium yet homely, carefully styled composition, crisp focus with soft creamy background blur, shot on a full-frame camera with a 50mm lens, high dynamic range, true-to-life colors, photorealistic, no text, no logos, no watermarks, no recognizable faces, nothing dated, worn or gloomy
 ```
 
 **uslugi-wewnatrz (16:9)**
 ```
-Hand in a yellow rubber glove wiping a stair handrail with a microfiber cloth, stairwell of an apartment building, clean tiles, red spray bottle on the step, soft daylight. Documentary editorial photography, natural soft daylight from the side, warm neutral palette of off-white, light oak and stainless steel, a single deep red accent object (#C01824), realistic textures, candid and calm, Polish small-town setting, 35mm lens, shallow depth of field, photorealistic, no text, no logos, no watermarks, no recognizable faces
+Close-up of a hand in a clean professional cleaning glove polishing a sleek handrail with a light grey microfiber cloth in a bright modern stairwell, glossy stone steps, sunlight reflections, a red spray bottle softly blurred in the background, sense of freshness and care. High-end editorial lifestyle photography as seen in a modern design and food magazine, bright airy natural light, clean contemporary Scandinavian-inspired interior, warm white and light oak tones with soft sage green, one subtle deep red accent detail, appetizing and inviting, premium yet homely, carefully styled composition, crisp focus with soft creamy background blur, shot on a full-frame camera with a 50mm lens, high dynamic range, true-to-life colors, photorealistic, no text, no logos, no watermarks, no recognizable faces, nothing dated, worn or gloomy
 ```
 
 **uslugi-zewnatrz (16:9)**
 ```
-Rake gathering colorful autumn leaves on a sidewalk next to a trimmed lawn and flower bed in front of an apartment block, red wheelbarrow nearby, crisp autumn morning light. Documentary editorial photography, natural soft daylight from the side, warm neutral palette of off-white, light oak and stainless steel, a single deep red accent object (#C01824), realistic textures, candid and calm, Polish small-town setting, 35mm lens, shallow depth of field, photorealistic, no text, no logos, no watermarks, no recognizable faces
+A wooden rake gathering golden autumn leaves on a clean light stone path beside a neatly trimmed lawn and well-kept flower beds in front of a modern residential building, a red garden wheelbarrow nearby, warm golden-hour sunlight, crisp and tidy. High-end editorial lifestyle photography as seen in a modern design and food magazine, bright airy natural light, clean contemporary Scandinavian-inspired interior, warm white and light oak tones with soft sage green, one subtle deep red accent detail, appetizing and inviting, premium yet homely, carefully styled composition, crisp focus with soft creamy background blur, shot on a full-frame camera with a 50mm lens, high dynamic range, true-to-life colors, photorealistic, no text, no logos, no watermarks, no recognizable faces, nothing dated, worn or gloomy
 ```
 
-**uslugi-zespol (4:3) – zastępczo, docelowo prawdziwe zdjęcie**
+**uslugi-zespol (4:3)**
 ```
-Two people in work clothes seen from behind and from the shoulders down, sweeping and raking leaves together on an estate sidewalk, one pointing as if explaining the task, red work gloves, autumn light. Documentary editorial photography, natural soft daylight from the side, warm neutral palette of off-white, light oak and stainless steel, a single deep red accent object (#C01824), realistic textures, candid and calm, Polish small-town setting, 35mm lens, shallow depth of field, photorealistic, no text, no logos, no watermarks, no recognizable faces
+Two people in matching clean work clothes and red gloves seen from behind and from the shoulders down, tending a neat flower bed together in front of a modern residential building, one pointing and explaining the task to the other, warm golden light, sense of teamwork and calm. High-end editorial lifestyle photography as seen in a modern design and food magazine, bright airy natural light, clean contemporary Scandinavian-inspired interior, warm white and light oak tones with soft sage green, one subtle deep red accent detail, appetizing and inviting, premium yet homely, carefully styled composition, crisp focus with soft creamy background blur, shot on a full-frame camera with a 50mm lens, high dynamic range, true-to-life colors, photorealistic, no text, no logos, no watermarks, no recognizable faces, nothing dated, worn or gloomy
 ```
 
 **firmy-spotkanie (16:9)**
 ```
-Business meeting catering on a conference table: platters of small homemade sandwiches, salads and cakes, coffee cups, notebooks and a laptop at the edge, bright modern office, people out of frame, one red serving tray. Documentary editorial photography, natural soft daylight from the side, warm neutral palette of off-white, light oak and stainless steel, a single deep red accent object (#C01824), realistic textures, candid and calm, Polish small-town setting, 35mm lens, shallow depth of field, photorealistic, no text, no logos, no watermarks, no recognizable faces
+Stylish business catering on a light oak conference table in a bright modern office with large windows and plants: elegant platters of mini sandwiches, colorful salads in glass bowls, fresh fruit and small cakes, coffee cups and a jug of water with lemon, notebook and laptop at the edge, people out of frame. High-end editorial lifestyle photography as seen in a modern design and food magazine, bright airy natural light, clean contemporary Scandinavian-inspired interior, warm white and light oak tones with soft sage green, one subtle deep red accent detail, appetizing and inviting, premium yet homely, carefully styled composition, crisp focus with soft creamy background blur, shot on a full-frame camera with a 50mm lens, high dynamic range, true-to-life colors, photorealistic, no text, no logos, no watermarks, no recognizable faces, nothing dated, worn or gloomy
 ```
-
-**o-nas-budynek i kontakt-wejscie**: tylko prawdziwe zdjęcia budynku przy ul. 3 Maja 18j/u (nie generujemy, bo to konkretne miejsce).
-
-## Lista ujęć na sesję w ZAZ (prawdziwe, za zgodą)
-1. Sala Chochelki w porze obiadu (restauracja-hero).
-2. Pracownik i kucharz-instruktor przy blacie, ujęcie od ramion w dół albo z boku (misja-praca).
-3. Ekipa porządkowa z instruktorem przy pracy na osiedlu (uslugi-zespol).
-4. Budynek i wejście od ul. 3 Maja (o-nas-budynek, kontakt-wejscie).
-5. Gotowe dania z dnia na talerzu (może zastąpić dzial-kuchnia).
