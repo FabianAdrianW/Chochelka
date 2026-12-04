@@ -36,9 +36,9 @@
  },
  {
   "name": "dowoz",
-  "w": 1264,
-  "h": 848,
-  "typ": "GEN (Google Flow)",
+  "w": 1376,
+  "h": 768,
+  "typ": "TYMCZASOWO kopia dzial-kuchnia",
   "opis": "Obiad na wynos / dowóz"
  },
  {
@@ -96,5 +96,19 @@
   "h": 1200,
   "typ": "PRAWDZIWE",
   "opis": "Wejście do ZAZ / restauracji"
+ },
+ {
+  "name": "o-nas-hero",
+  "w": 1376,
+  "h": 768,
+  "typ": "TYMCZASOWO kopia restauracja-hero",
+  "opis": "Hero restauracji"
+ },
+ {
+  "name": "kadra-zespol",
+  "w": 1200,
+  "h": 896,
+  "typ": "TYMCZASOWO kopia uslugi-zespol",
+  "opis": "Ekipa z instruktorem przy pracy"
  }
 ]

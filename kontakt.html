@@ -48,15 +48,26 @@
     <div class="ctas"><a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&amp;query=ul.+3+Maja+18j+O%C5%82awa" rel="noopener">Otwórz w&nbsp;Mapach Google</a></div>
   </div>
 </div></section>
-<section class="sec" aria-labelledby="form-h"><div class="wrap feature">
-  <div><p class="kicker">Wiadomość</p><h2 id="form-h">Wolisz napisać?</h2><p class="lead" style="margin-top:14px">Formularz otworzy Twój program pocztowy z&nbsp;gotową wiadomością do biura. Nic nie wysyłamy przez tę stronę.</p></div>
-  <form class="form" data-mailto="biuro@zazolawa.org.pl">
-    <label>Temat<select name="temat"><option>Catering</option><option>Sprzątanie i zieleń</option><option>Ulga PFRON dla firmy</option><option>Inne</option></select></label>
-    <label>Imię lub firma <span class="hint">(opcjonalnie)</span><input name="imie" autocomplete="name"></label>
-    <label>Telefon lub e-mail <span class="hint">(żebyśmy mogli odpowiedzieć)</span><input name="kontakt" required autocomplete="email"></label>
-    <label>Wiadomość <span class="hint">(opcjonalnie)</span><textarea name="wiadomosc"></textarea></label>
-    <p><button class="btn btn--act" type="submit">Przygotuj e-mail</button></p>
-  </form>
+<section class="sec" aria-labelledby="form-h"><div class="wrap">
+  <div class="contact-box">
+    <div class="contact-box__info">
+      <p class="kicker">Wiadomość</p>
+      <h2 id="form-h">Wolisz napisać?</h2>
+      <p>Formularz otworzy Twój program pocztowy z&nbsp;gotową wiadomością do biura.</p>
+      <ul class="contact-box__alt">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.2l1.6 4-2 1.3a11 11 0 0 0 5 5l1.3-2 4 1.6V17a3 3 0 0 1-3 3A15 15 0 0 1 2 7a3 3 0 0 1 3-3z"/></svg><a href="tel:+48783042573">783 042 573</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:biuro@zazolawa.org.pl">biuro@zazolawa.org.pl</a></li>
+      </ul>
+      <p class="helps"><svg viewBox="0 0 28 15" aria-hidden="true"><path d="M2 14a12 12 0 0 1 24 0" fill="none" stroke="#FCCC00" stroke-width="3" stroke-linecap="round"/><path d="M8 14a6 6 0 0 1 12 0" fill="none" stroke="#E42484" stroke-width="3" stroke-linecap="round"/></svg><span>Każde zlecenie to praca dla naszego zespołu.</span></p>
+    </div>
+    <form class="form form--compact" data-mailto="biuro@zazolawa.org.pl">
+      <label>Temat<select name="temat"><option>Catering</option><option>Obiady z dowozem</option><option>Sprzątanie i zieleń</option><option>Ulga PFRON dla firmy</option><option>Inne</option></select></label>
+      <label>Imię lub firma <span class="hint">opcjonalnie</span><input name="imie" autocomplete="name"></label>
+      <label class="full">Telefon lub e-mail <span class="hint">żebyśmy mogli odpowiedzieć</span><input name="kontakt" required autocomplete="email"></label>
+      <label class="full">Wiadomość <span class="hint">opcjonalnie</span><textarea name="wiadomosc" rows="3"></textarea></label>
+      <div class="full form__foot"><button class="btn btn--act" type="submit">Przygotuj e-mail</button><span class="hint">Nic nie wysyłamy przez tę stronę.</span></div>
+    </form>
+  </div>
 </div></section>
 
 </main>
