@@ -1,0 +1,100 @@
+[
+ {
+  "name": "hero-kuchnia",
+  "w": 2400,
+  "h": 1350,
+  "typ": "GEN → potem PRAWDZIWE",
+  "opis": "Hero: praca w kuchni Chochelki"
+ },
+ {
+  "name": "dzial-kuchnia",
+  "w": 1600,
+  "h": 1200,
+  "typ": "GEN",
+  "opis": "Karta działu: Restauracja"
+ },
+ {
+  "name": "dzial-porzadek",
+  "w": 1600,
+  "h": 1200,
+  "typ": "GEN",
+  "opis": "Karta działu: porządek i zieleń"
+ },
+ {
+  "name": "misja-praca",
+  "w": 1800,
+  "h": 1200,
+  "typ": "PRAWDZIWE (zgody!)",
+  "opis": "Misja: pracownik i instruktor"
+ },
+ {
+  "name": "catering",
+  "w": 1800,
+  "h": 1200,
+  "typ": "GEN",
+  "opis": "Catering"
+ },
+ {
+  "name": "dowoz",
+  "w": 1600,
+  "h": 1200,
+  "typ": "GEN",
+  "opis": "Obiad na wynos / dowóz"
+ },
+ {
+  "name": "restauracja-hero",
+  "w": 2400,
+  "h": 1350,
+  "typ": "PRAWDZIWE (sala) / GEN tymczasowo",
+  "opis": "Hero restauracji"
+ },
+ {
+  "name": "uslugi-hero",
+  "w": 2400,
+  "h": 1350,
+  "typ": "GEN",
+  "opis": "Hero usług: czysta klatka schodowa"
+ },
+ {
+  "name": "uslugi-wewnatrz",
+  "w": 1200,
+  "h": 1500,
+  "typ": "GEN",
+  "opis": "Usługi w budynku"
+ },
+ {
+  "name": "uslugi-zewnatrz",
+  "w": 1200,
+  "h": 1500,
+  "typ": "GEN",
+  "opis": "Usługi na zewnątrz"
+ },
+ {
+  "name": "uslugi-zespol",
+  "w": 1800,
+  "h": 1200,
+  "typ": "PRAWDZIWE (zgody!)",
+  "opis": "Ekipa z instruktorem przy pracy"
+ },
+ {
+  "name": "firmy-spotkanie",
+  "w": 1800,
+  "h": 1200,
+  "typ": "GEN",
+  "opis": "Catering na spotkanie firmowe"
+ },
+ {
+  "name": "o-nas-budynek",
+  "w": 2400,
+  "h": 1350,
+  "typ": "PRAWDZIWE",
+  "opis": "Budynek ZAZ, ul. 3 Maja 18j"
+ },
+ {
+  "name": "kontakt-wejscie",
+  "w": 1600,
+  "h": 1200,
+  "typ": "PRAWDZIWE",
+  "opis": "Wejście do ZAZ / restauracji"
+ }
+]
