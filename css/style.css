@@ -478,15 +478,23 @@ button.btn{font-family:var(--f-body)}
 .film__sound svg{width:18px;height:18px}
 .film__sound:hover{transform:translateX(-50%) translateY(-2px)}
 .film__sound:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.rehab--film h2{font-size:clamp(1.9rem,3vw,2.6rem)}
-.rehab--film .flow{grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
-.rehab--film .flow li{grid-template-columns:1fr;align-content:start;gap:10px;padding:18px;border:1px solid rgba(255,255,255,.12);border-radius:12px;background:rgba(255,255,255,.03);transition:border-color .3s,background .3s}
-.rehab--film .flow li:hover{border-color:rgba(255,255,255,.28);background:rgba(255,255,255,.06)}
-.rehab--film .flow li::before{width:30px;height:30px;font-size:.92rem}
-.rehab--film .flow p{font-size:.9rem;line-height:1.5}
-.rehab--film .facts3{margin-top:clamp(32px,4vw,48px)}
+.rehab--film h2{font-size:clamp(1.8rem,2.8vw,2.4rem)}
+.rehab--film .lead{margin-top:10px!important}
+/* Kolejność zdarzeń: jedna linia, bez numerów */
+.chain{list-style:none;margin:22px 0 0;padding:0;position:relative}
+.chain::before{content:"";position:absolute;left:5px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--y),var(--m),var(--l),#5BBDEB);border-radius:2px}
+.chain li{position:relative;padding:7px 0 7px 28px;line-height:1.45}
+.chain li::before{content:"";position:absolute;left:0;top:13px;width:12px;height:12px;border-radius:50%;background:var(--ink);border:2px solid var(--c,var(--y));transition:background .3s,transform .3s var(--ease)}
+.chain li:nth-child(2){--c:var(--m)}.chain li:nth-child(3){--c:var(--l)}.chain li:nth-child(4){--c:#5BBDEB}
+.chain li:hover::before{background:var(--c,var(--y));transform:scale(1.2)}
+.chain b{font-weight:600;color:var(--on-ink)}
+.chain span{color:var(--on-ink-muted);font-size:.94rem}
+.chain span::before{content:" · "}
+.facts3--in{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px!important;padding-top:20px}
+.facts3--in b{font-size:1.15rem}
+.facts3--in p{font-size:.86rem;line-height:1.45}
 @media (max-width:860px){
   .rehab__grid--film{grid-template-columns:1fr}
   .film{height:min(calc(100svh - var(--nav-h) - 120px),600px);width:auto;max-width:100%;margin-inline:auto}
 }
-@media (max-width:520px){.rehab--film .flow{grid-template-columns:1fr}}
+@media (max-width:520px){.facts3--in{grid-template-columns:1fr}.chain span{display:block}.chain span::before{content:none}}
