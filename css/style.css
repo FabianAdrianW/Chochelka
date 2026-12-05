@@ -410,9 +410,10 @@ mark.todo{background:transparent;color:inherit;opacity:.75;border-bottom:1px das
 .rainbow i{flex:1}
 .rainbow i:nth-child(1){background:var(--y)}.rainbow i:nth-child(2){background:var(--m)}.rainbow i:nth-child(3){background:var(--v)}.rainbow i:nth-child(4){background:var(--l)}.rainbow i:nth-child(5){background:#009CD8}
 
-.callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none;align-items:center;justify-content:center;gap:10px;min-height:52px;border-radius:999px;background:#005F8F;color:#fff;font-weight:700;text-decoration:none;box-shadow:var(--shadow-lift);transform:translateY(130%);transition:transform .5s var(--ease)}
+.callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none;align-items:center;justify-content:center;gap:10px;min-height:52px;border-radius:999px;background:#fff;color:#1B1B1F;border:1px solid rgba(0,0,0,.08);font-weight:700;text-decoration:none;box-shadow:var(--shadow-lift);transform:translateY(130%);transition:transform .5s var(--ease)}
 .callbar svg{width:18px;height:18px}
-@media (prefers-color-scheme:dark){.callbar{background:#0B4A6E;color:#fff;box-shadow:0 10px 30px -10px rgba(0,0,0,.7)}}
+.callbar svg{color:#C01824}
+@media (prefers-color-scheme:dark){.callbar{background:#fff;color:#1B1B1F;box-shadow:0 10px 30px -10px rgba(0,0,0,.7)}}
 .callbar.show{transform:none}
 
 /* ---------- Responsywność ---------- */
