@@ -62,8 +62,14 @@
 </div></section>
 
 <section class="rehab sec" aria-labelledby="reh-h"><div class="wrap">
-  <div class="rehab__grid">
-    <figure class="rehab__photo" style="margin:0"><img src="img/foto/misja-praca.webp" width="1200" height="896" alt="Dwie osoby w fartuchach wspólnie kroją warzywa, jedna prowadzi dłoń drugiej" loading="lazy" decoding="async" class=""><figcaption>Zdjęcie poglądowe</figcaption></figure>
+  <div class="rehab__grid rehab__grid--film">
+    <figure class="film" style="margin:0">
+      <video class="film__v" controls playsinline preload="metadata" width="720" height="1280" poster="img/video/zaz-olawa-film-poster.webp" aria-label="Film: jak działa ZAZ Oława i co daje Twoje zamówienie (58 sekund, z napisami)">
+        <source src="img/video/zaz-olawa-film.mp4" type="video/mp4">
+      </video>
+      <button class="film__sound" type="button" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>Włącz dźwięk</button>
+      <figcaption class="film__cap">Minuta o&nbsp;tym, jak działa zakład</figcaption>
+    </figure>
     <div>
       <p class="kicker">Dlaczego to ma znaczenie</p>
       <h2 id="reh-h">Tak Twoje zamówienie pomaga</h2>

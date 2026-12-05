@@ -78,4 +78,27 @@
       location.href = `mailto:${form.dataset.mailto}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   }
+
+  // Film: rusza bez dźwięku, gdy jest widoczny; dźwięk na żądanie
+  const film = document.querySelector('.film__v');
+  if (film) {
+    const btn = document.querySelector('.film__sound');
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!calm && 'IntersectionObserver' in window) {
+      let userTook = false;
+      film.controls = false; film.muted = true;
+      btn.hidden = false;
+      new IntersectionObserver(([e]) => {
+        if (e.isIntersecting && e.intersectionRatio >= .5) { if (!userTook) film.play().catch(() => {}); }
+        else film.pause();
+      }, { threshold: [0, .5] }).observe(film);
+      btn.addEventListener('click', () => {
+        userTook = true;
+        film.muted = false; film.currentTime = 0; film.controls = true;
+        btn.hidden = true;
+        film.play().catch(() => {});
+      });
+      film.addEventListener('ended', () => { if (!userTook) { film.currentTime = 0; film.play().catch(() => {}); } });
+    }
+  }
 })();
